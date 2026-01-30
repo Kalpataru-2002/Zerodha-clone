@@ -1,0 +1,71 @@
+/* Navbar */
+.nav-link {
+    margin-left: 40px;
+}
+
+/* Pricing  */
+.pricing-span {
+  display: flex;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+/* Footer */
+.footer a {
+  text-decoration: none;
+  color: #666;
+  font-size: 15px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.footer a:hover {
+  color: #3a55db;       
+}
+
+.icon {
+  display:flex;
+}
+
+.icon a {
+  font-size: 20px;
+  margin-right: 20px;
+}
+
+/* Footer */
+.Bottom-footer {
+  display: flex;
+  justify-content: center;   
+  flex-wrap: wrap;           
+  gap: 20px;                 
+}
+
+.Bottom-footer a {
+  font-size: 12px;
+  color: #666;
+}
+
+.UniverseP {
+  font-size: 14px;
+  margin-top: 14px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* brokerage */
+.brokerage {
+  font-size: 12px;
+  margin-left: 12px;
+  margin-top: 20px;
+}
+
+.brokerage h3 {
+  font-size: 14px;
+}
+
+/* CreateTicket */
+.createTicket a {
+  text-decoration: none;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 14px;
+}
+
